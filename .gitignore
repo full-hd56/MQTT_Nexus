@@ -1,0 +1,9 @@
+node_modules/
+dist/
+
+#รหัสผ่าน
+.env
+dynamic-security.json*
+
+#โค้ด ESP32  ,Device Key
+field_node/
